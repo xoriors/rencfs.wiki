@@ -6,7 +6,7 @@ yay -S android-sdk android-sdk-build-tools
 yay -S android-sdk android-ndk
 ```
 
-in `~/.cargo/config.toml`:
+In `~/.cargo/config.toml`:
 ```toml
 [target.aarch64-linux-android]
 ar = "/home/gnome/Android/Sdk/ndk/NDK/arm64/bin/aarch64-linux-android-ar"
